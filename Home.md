@@ -13,6 +13,7 @@ git ---- version control system
     in 2005 Bitkeeper ----they are not any more in market.
 
 Linus trovald: Developed own open source version control system, called git with feature.
+
             -----high speed
             -----data security
             ----data integrity
@@ -143,9 +144,11 @@ ________________________________________
 
             62bbac09a282cbd8c480440cc47089bab79a8a53
 
-Min project ------sha1 as == 7
-Mid range -------sha1 as ==12
-Big project -------SHa1 as ===15 or own choice
+            Min project ------sha1 as == 7
+
+            Mid range -------sha1 as ==12
+
+            Big project -------SHa1 as ===15 or own choice
 
 	              # git show 62bbac0 ------details for Sha1 commit
 
